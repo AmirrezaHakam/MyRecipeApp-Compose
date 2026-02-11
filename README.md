@@ -5,6 +5,11 @@ It fetches recipe categories from **TheMealDB API** and displays them in a grid.
 
 ---
 
+## 📸 Screenshot
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/6855111d-371e-439c-9bd0-af9a4f974b4f" />
+
+---
+
 ## ✨ Features
 - Jetpack Compose UI
 - MVVM Architecture
