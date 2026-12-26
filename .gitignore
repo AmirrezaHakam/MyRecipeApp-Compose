@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Additional Android & Kotlin artifacts
+.kotlin/
+*.apk
+*.aar
+*.log
